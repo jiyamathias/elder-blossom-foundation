@@ -30,7 +30,7 @@ export default function Hero() {
         </h1>
         <p className="text-xl text-gray-100 mb-8 max-w-4xl mx-auto leading-relaxed">
           Nurturing hope, fostering connection, and celebrating the golden years with dignity and joy; At Elder Blossom
-          Foundation, we believe aging is not about growing old it's about growing gold. We're dedicated to ensuring
+          Humanitarian Foundation, we believe aging is not about growing old it's about growing gold. We're dedicated to ensuring
           every elder in our community feels valued, connected, and empowered to live their fullest life.
         </p>
         <button onClick={(e) => handleSmoothScroll(e, "our-story")} className="px-8 py-3 bg-white text-primary rounded-md font-semibold hover:bg-primary hover:text-white transition cursor-pointer">

@@ -65,7 +65,7 @@ export default function AboutPage() {
               Elder Blossom Foundation is the operating name of Elder Blossom Humanitarian Foundation, which owns and
               operates www.elderblossomfoundation.org.
             </p>
-            <p className="leading-relaxed">Charity ID / Registration No.: 8666198</p>
+            <p className="leading-relaxed">Charity ID / Registration Number: 8666198</p>
             <p className="leading-relaxed">Address: 8 Harrison Sholaja Street, Ago Palace Way, Okota, Lagos, Nigeria</p>
           </div>
         </div>
