@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
 
 export default function WhoWeAre() {
   return (
@@ -13,7 +14,7 @@ export default function WhoWeAre() {
             <div className="mb-8">
               <h3 className="text-2xl font-bold text-primary mb-4">About Us</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Elder Blossom Foundation is a nonprofit initiative dedicated to improving the quality of life for
+                Elder Blossom Humanitarian Foundation is a nonprofit initiative dedicated to improving the quality of life for
                 elderly individuals in our community. We focus on creating safe, engaging, and compassionate community
                 where elders feel valued and supported.
               </p>
@@ -23,23 +24,13 @@ export default function WhoWeAre() {
               </p>
             </div>
 
-            <div>
-              <h3 className="text-2xl font-bold text-primary mb-4">Our Story</h3>
-              <p className="text-gray-700 leading-relaxed mb-4">
-                Elder Blossom Foundation began with a simple vision: to create a community where aging is celebrated.
-                Our founders recognized the growing need for meaningful engagement and support for elderly individuals.
-              </p>
-              <p className="text-gray-700 leading-relaxed">
-                Since our inception, we have been discovering flowers in our elders' gardens and helping them continue
-                to flourish when given proper care. Like life-discovering flowers, our elders continue to flourish when
-                given proper care.
-              </p>
-            </div>
-
             <div className="flex gap-4 mt-8">
-              {/* <button className="px-6 py-2 bg-primary text-white rounded-md font-medium hover:bg-opacity-90 transition cursor-pointer">
+              <Link
+                href="/about"
+                className="px-6 py-2 bg-primary text-white rounded-md font-medium hover:opacity-90 transition"
+              >
                 Learn More
-              </button> */}
+              </Link>
               <a href="https://flutterwave.com/donate/p4efl3vhwci7" target="_blank" rel="noopener noreferrer">
                 <button className="px-6 py-2 border-2 border-primary text-primary rounded-md font-medium hover:bg-primary hover:text-white transition cursor-pointer">
                   Donate
