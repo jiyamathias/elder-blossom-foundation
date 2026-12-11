@@ -22,7 +22,7 @@ export default function Footer() {
             <h4 className="font-bold text-xl">Copyright © 2026 Elder Blossom</h4>
             <h4 className="font-bold text-xl mb-4">Humanitarian Foundation</h4>
             <p className="text-sm text-gray-200 mb-2">All rights reserved.</p>
-            <p className="text-sm text-gray-200 mb-8">Charity ID / Registration No.: 8666198</p>
+            <p className="text-sm text-gray-200 mb-8">Charity ID / Registration Number: 8666198</p>
 
             {/* Social Media Icons */}
             <div className="flex gap-4">
