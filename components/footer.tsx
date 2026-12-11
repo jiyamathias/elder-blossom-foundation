@@ -6,9 +6,9 @@ import { Facebook, Youtube, Linkedin, Instagram } from "lucide-react"
 
 export default function Footer() {
   const handleSmoothScroll = (e: React.MouseEvent<HTMLAnchorElement>, targetId: string) => {
-    e.preventDefault()
     const element = document.getElementById(targetId)
     if (element) {
+      e.preventDefault()
       element.scrollIntoView({ behavior: "smooth", block: "start" })
     }
   }
@@ -19,9 +19,10 @@ export default function Footer() {
         <div className="flex flex-col gap-12 lg:flex-row lg:justify-between lg:items-start">
           {/* Copyright Column */}
           <div>
-            <h4 className="font-bold text-xl">Copyright © 2023 Elder Blossom</h4>
-            <h4 className="font-bold text-xl mb-4">Foundation</h4>
-            <p className="text-sm text-gray-200 mb-8">All right reserved.</p>
+            <h4 className="font-bold text-xl">Copyright © 2026 Elder Blossom</h4>
+            <h4 className="font-bold text-xl mb-4">Humanitarian Foundation</h4>
+            <p className="text-sm text-gray-200 mb-2">All rights reserved.</p>
+            <p className="text-sm text-gray-200 mb-8">Charity ID / Registration No.: 8666198</p>
 
             {/* Social Media Icons */}
             <div className="flex gap-4">
@@ -47,49 +48,47 @@ export default function Footer() {
               <h4 className="font-bold text-xl mb-4">Pages</h4>
               <ul className="space-y-2">
                 <li>
-                  <a
-                    href="#our-story"
-                    onClick={(e) => handleSmoothScroll(e, "our-story")}
+                  <Link href="/about#our-story"
                     className="hover:text-gray-200 transition cursor-pointer"
                   >
                     Our Story
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
-                    href="#recent-event"
+                  <Link
+                    href="/#recent-event"
                     onClick={(e) => handleSmoothScroll(e, "recent-event")}
                     className="hover:text-gray-200 transition cursor-pointer"
                   >
                     Recent Event
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
-                    href="#gallery"
+                  <Link
+                    href="/#gallery"
                     onClick={(e) => handleSmoothScroll(e, "gallery")}
                     className="hover:text-gray-200 transition cursor-pointer"
                   >
                     Gallery
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
-                    href="#objective"
+                  <Link
+                    href="/#objective"
                     onClick={(e) => handleSmoothScroll(e, "objective")}
                     className="hover:text-gray-200 transition cursor-pointer"
                   >
                     Aims and Objectives
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a
-                    href="#become-a-partner"
+                  <Link
+                    href="/#become-a-partner"
                     onClick={(e) => handleSmoothScroll(e, "become-a-partner")}
                     className="hover:text-gray-200 transition cursor-pointer"
                   >
                     Become a Partner
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -104,9 +103,18 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a href="tel:+234123456789" className="hover:text-gray-200 transition">
+                  <a href="tel:+2348059016845" className="hover:text-gray-200 transition">
                     +2348059016845
                   </a>
+                </li>
+                <li>
+                  <address className="not-italic">
+                    8 Harrison Sholaja Street,
+                    <br />
+                    Ago Palace Way, Okota,
+                    <br />
+                    Lagos, Nigeria
+                  </address>
                 </li>
               </ul>
             </div>

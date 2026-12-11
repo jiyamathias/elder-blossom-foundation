@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Elder Blossom Foundation",
+  title: "Elder Blossom Humanitarian Foundation",
   description: "Where Every Elder Blooms with Purpose",
   generator: "v0.app",
 }

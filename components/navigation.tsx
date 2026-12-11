@@ -22,7 +22,7 @@ export default function Navigation() {
         <Link href="/" className="flex items-center gap-2">
           <Image
             src="/images/logo.png"
-            alt="Elder Blossom Foundation"
+            alt="Elder Blossom Humanitarian Foundation"
             width={40}
             height={40}
             className="h-12 md:h-14 w-auto"
@@ -33,6 +33,9 @@ export default function Navigation() {
         <div className="hidden md:flex items-center gap-8">
           <Link href="/" className="text-sm font-medium text-gray-700 hover:text-primary transition">
             Home
+          </Link>
+          <Link href="/about" className="text-sm font-medium text-gray-700 hover:text-primary transition">
+            About
           </Link>
           <Link href="/donate" className="text-sm font-medium text-gray-700 hover:text-primary transition">
             Donate
@@ -64,6 +67,13 @@ export default function Navigation() {
                 className="text-sm font-medium text-gray-700 hover:text-primary transition py-2"
               >
                 Home
+              </Link>
+              <Link
+                href="/about"
+                onClick={() => setIsMenuOpen(false)}
+                className="text-sm font-medium text-gray-700 hover:text-primary transition py-2"
+              >
+                About
               </Link>
               <Link
                 href="/donate"
